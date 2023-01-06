@@ -25,5 +25,11 @@ Let's analyze this, LynxVR uses comma seperated values to send data into the gam
 
 ``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
 
+## Client Mode
+*🔒 Unlock the full potential of LynxVR using any custom apps like OBS, Unreal Engine or Third Party Applications using LynxVR*
+
+## Desktop Mode 
+*📢 Most Devices will use this method for connecting to LynxVR, this is due to all the different protocols and us wanting to make a standard.*
+
 
 
