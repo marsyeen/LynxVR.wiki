@@ -14,16 +14,17 @@ Once the Standalone OSC Client is connected it will send the following data to t
 ``/avatar/parameters/lynxhr_hr3_s`` (Signed Float) :<br />
 ``/avatar/parameters/lynxhr_bat`` (Float) :<br />
 ``/avatar/parameters/lynxhr_bat_charging``(Boolean) :<br />
+``/avatar/parameters/lynxhr_slvl``(Float) :<br />
 
 **NEOSVR IMPLEMENTATION**<br />
 *⚠️ This feature is currently unavailable and is **will be available soon***<br />
 *⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
 <br />
-Example Data Received in NeosVR : ``255,1,1,100,0`` or ``255,1,1,100,false``
+Example Data Received in NeosVR : ``255,1,1,100,0,50.00`` or ``255,1,1,100,false,50.00``
 
 Let's analyze this, LynxVR uses comma seperated values to send data into the game. Each data variables will be at the same position to keep backwards compatibility and prevent breaking changes.
 
-``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
+``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean), Stress Level (Float)```
 
 We can also use **Cloud Variables** but this is not officially supported by LynxVR
 
@@ -37,7 +38,7 @@ Custom Implementations can be created on the watch by adding a custom port for y
 By default we use port **9554** for custom implementations as NeosVR is being used on port **9555** (This can be changed)
 
 Data Structure : <br />
-``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
+``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean), Stress Level (Float)```
 
 ## Desktop Mode 
 *📢 Most Devices will use this method for connecting to LynxVR, this is due to all the different protocols and us wanting to make a standard.*
@@ -49,10 +50,11 @@ The watch will connect to the computer running LynxVR Application on their compu
 ``/avatar/parameters/lynxhr_hr3_s`` (Signed Float) :<br />
 ``/avatar/parameters/lynxhr_bat`` (Float) :<br />
 ``/avatar/parameters/lynxhr_bat_charging``(Boolean) :<br />
+``/avatar/parameters/lynxhr_slvl``(Float) :<br />
 
 and 
 
-``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
+``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean), Stress Level (Float)``
 
 **⚠️ The API will only send Data will only be received once HR Changes or Battery Info Changes**
 
