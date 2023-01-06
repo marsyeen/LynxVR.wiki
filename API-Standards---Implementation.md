@@ -38,6 +38,18 @@ Data Structure : <br />
 
 ## Desktop Mode 
 *📢 Most Devices will use this method for connecting to LynxVR, this is due to all the different protocols and us wanting to make a standard.*
+If for any reason we cannot develop an app for the device to support LynxVR we'll use other ways of connecting to your device such as **Bluetooth, Third Party Apps or Custom Firmwares**
+
+The watch will connect to the computer running LynxVR Application on their computer. Once connected the application will send a **Mixed Dataset at the same time**<br/><br/>
+``/avatar/parameters/lynxhr_hr1_i`` (Integer) :<br />
+``/avatar/parameters/lynxhr_hr2_u`` (Unsigned Float) :<br />
+``/avatar/parameters/lynxhr_hr3_s`` (Signed Float) :<br />
+``/avatar/parameters/lynxhr_bat`` (Float) :<br />
+``/avatar/parameters/lynxhr_bat_charging``(Boolean) :<br />
+
+and 
+
+``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
 
 **⚠️ The API will only send Data will only be received once HR Changes or Battery Info Changes**
 
