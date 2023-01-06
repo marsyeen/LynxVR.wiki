@@ -1,3 +1,5 @@
+# Currently Supported
+
 | Device Name      | Operating System | Standalone Mode | Client Mode | Desktop Mode | Bluetooth / Network |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Samsung Galaxy Watch 4      | WearOS 3       | ✅ |✅ |✅ | Network |
