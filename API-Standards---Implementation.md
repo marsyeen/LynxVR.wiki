@@ -54,3 +54,4 @@ and
 
 **⚠️ The API will only send Data will only be received once HR Changes or Battery Info Changes**
 
+***STANDARDS ARE IMPORTANT, STANDARDS ARE IMPORTANT, STANDARDS ARE IMPORTANT, STANDARDS ARE IMPORTANT, STANDARDS ARE IMPORTANT!***
