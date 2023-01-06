@@ -16,7 +16,13 @@ Once the Standalone OSC Client is connected it will send the following data to t
 ``/avatar/parameters/lynxhr_bat_charging``(Boolean) :<br />
 
 **NEOSVR IMPLEMENTATION**<br />
-*⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*
+*⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
+<br />
+Example Data Received in NeosVR : ``255,1,1,100,0`` or ``255,1,1,100,false``
+
+Let's analyze this, LynxVR uses comma seperated values to send data into the game. Each data variables will be at the same position to keep backwards compatibility and prevent breaking changes.
+
+``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
 
 
 
