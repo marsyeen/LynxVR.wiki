@@ -4,6 +4,8 @@
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Samsung Galaxy Watch 4      | WearOS 3       | ✅ |✅ |✅ | Network |
 | Samsung Galaxy Watch 5      | WearOS 3       | ✅ |✅ |✅ | Network |
+| Fossil Watch Gen 4      | WearOS 2       | ✅ |✅ |✅ | Network |
+| Fossil Watch Gen 5      | WearOS 2       | ✅ |✅ |✅ | Network |
 | Fossil Watch Gen 6      | WearOS 3       | ✅ |✅ |✅ | Network |
 | Pixel Watch     | WearOS 3       | ✅ |✅ |✅ | Network |
 | Samsung Galaxy Watch 1      | Tizen      | ❌ |❌ |✅ | Network |
