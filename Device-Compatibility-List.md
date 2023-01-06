@@ -20,6 +20,7 @@
 | Samsung Galaxy Watch 2      | Tizen       | ❌ |❌ |✅ | Network |
 | Samsung Galaxy Watch 3      | Tizen       | ❌ |❌ |✅ | Network |
 | COOSPO H6 Heart Rate Monitor Chest Strap      |        | ❌ |❌ |✅ | Bluetooth |
+PineTime | **Unknown** | ❌ |❌ |✅ | **Unknown** |
 
 # Don't see your device?
 Request Implementation (if possible) we want to support the most devices as possible, Create an **Issue** on the github page
