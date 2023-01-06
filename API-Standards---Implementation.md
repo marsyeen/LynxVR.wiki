@@ -6,7 +6,7 @@
 ## Standalone Mode
 The standalone mode is currently only being used as ___OSC for VRchat___ or ___WebSocket for NeosVR___ but can be implemented for other games.
 
-**VRCHAT IMPLEMENTATION**
+**VRCHAT IMPLEMENTATION**<br />
 Once the Standalone OSC Client is connected it will send the following data to theses addresses<br />
 <br />
 ``/avatar/parameters/lynxhr_hr1_i`` (Integer) :<br />
