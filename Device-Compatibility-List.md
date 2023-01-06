@@ -11,3 +11,8 @@
 | Miband 4      | **Unknown**       | ❌ |❌ |✅ | Blueooth LE |
 | Amazefit 5      | **Unknown**       | ❌ |❌ |✅ | Blueooth LE |
 | Amazefit 4      | **Unknown**       | ❌ |❌ |✅ | Blueooth LE |
+
+# Upcoming Support
+
+# Don't see your device?
+Request Implementation (if possible) we want to support the most devices as possible, Create an **Issue** on the github page
