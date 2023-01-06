@@ -28,8 +28,16 @@ Let's analyze this, LynxVR uses comma seperated values to send data into the gam
 ## Client Mode
 *🔒 Unlock the full potential of LynxVR using any custom apps like OBS, Unreal Engine or Third Party Applications using LynxVR*
 
+**CUSTOM IMPLEMENTATION**<br />
+Custom Implementations can be created on the watch by adding a custom port for your application or service, **please note: You cannot add multiple port for the client mode to connect to multiple apps at once, for example OBS and Unreal Engine Game**. this will come at a later date. 
+
+By default we use port **9554** for custom implementations as NeosVR is being used on port **9555** (This can be changed)
+
+Data Structure : <br />
+``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
+
 ## Desktop Mode 
 *📢 Most Devices will use this method for connecting to LynxVR, this is due to all the different protocols and us wanting to make a standard.*
 
-
+**⚠️ The API will only send Data will only be received once HR Changes or Battery Info Changes**
 
