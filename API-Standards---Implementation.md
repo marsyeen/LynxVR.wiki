@@ -25,6 +25,8 @@ Let's analyze this, LynxVR uses comma seperated values to send data into the gam
 
 ``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean)``
 
+We can also use **Cloud Variables** but this is not officially supported by LynxVR
+
 ## Client Mode
 *⚠️ As the NeosVR Implementation cannot be used with Server Mode or Standalone yet we're currently using Client Mode, **Standalone will be available soon for NeosVR***<br />
 *🔒 Unlock the full potential of LynxVR using any custom apps like OBS, Unreal Engine or Third Party Applications using LynxVR*
