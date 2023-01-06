@@ -16,6 +16,7 @@ Once the Standalone OSC Client is connected it will send the following data to t
 ``/avatar/parameters/lynxhr_bat_charging``(Boolean) :<br />
 
 **NEOSVR IMPLEMENTATION**<br />
+*⚠️ This feature is currently unavailable and is **will be available soon***<br />
 *⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
 <br />
 Example Data Received in NeosVR : ``255,1,1,100,0`` or ``255,1,1,100,false``
