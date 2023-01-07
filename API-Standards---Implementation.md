@@ -33,7 +33,7 @@ Custom Implementations can be created on the watch by adding a custom port for y
 By default we use port **9554** for custom implementations as NeosVR is being used on port **9555** (This can be changed)
 
 Data Structure : <br />
-***⚠️CUSTOM IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR! ***<br />
+***⚠️CUSTOM IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR!***<br />
 
 ## Desktop Mode 
 *📢 Most Devices will use this method for connecting to LynxVR, this is due to all the different protocols and us wanting to make a standard.*
