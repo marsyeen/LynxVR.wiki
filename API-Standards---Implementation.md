@@ -21,7 +21,7 @@ Once the Standalone OSC Client is connected it will send the following data to t
 *⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
 <br />
 
-***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR! ***<br />
+***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR!***<br />
 
 ## Client Mode
 *⚠️ As the NeosVR Implementation cannot be used with Server Mode or Standalone yet we're currently using Client Mode, **Standalone will be available soon for NeosVR***<br />
@@ -49,7 +49,7 @@ The watch will connect to the computer running LynxVR Application on their compu
 
 and 
 
-***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR! ***<br />
+***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR!***<br />
 
 **⚠️ The API will only send Data will only be received once HR Changes or Battery Info Changes**
 
