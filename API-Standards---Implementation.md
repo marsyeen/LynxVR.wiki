@@ -20,13 +20,8 @@ Once the Standalone OSC Client is connected it will send the following data to t
 *⚠️ This feature is currently unavailable and is **will be available soon***<br />
 *⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
 <br />
-Example Data Received in NeosVR : ``bpm=255,spo2=0,stress_lvl=0,bat=100,=bat_charging=false``
 
-Let's analyze this, LynxVR uses comma seperated values to send data into the game. Each data variables will be at the same position to keep backwards compatibility and prevent breaking changes.
-
-**UNAVAILABLE**
-
-We can also use **Cloud Variables** but this is not officially supported by LynxVR
+***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR! ***<br />
 
 ## Client Mode
 *⚠️ As the NeosVR Implementation cannot be used with Server Mode or Standalone yet we're currently using Client Mode, **Standalone will be available soon for NeosVR***<br />
@@ -38,7 +33,7 @@ Custom Implementations can be created on the watch by adding a custom port for y
 By default we use port **9554** for custom implementations as NeosVR is being used on port **9555** (This can be changed)
 
 Data Structure : <br />
-Example Data Received in NeosVR : ``bpm=255,spo2=0,stress_lvl=0,bat=100,=bat_charging=false``
+***⚠️CUSTOM IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR! ***<br />
 
 ## Desktop Mode 
 *📢 Most Devices will use this method for connecting to LynxVR, this is due to all the different protocols and us wanting to make a standard.*
@@ -54,7 +49,7 @@ The watch will connect to the computer running LynxVR Application on their compu
 
 and 
 
-``hr1 (Integer) , hr2 (Unsigned Float)  ,  hr3 (Signed Float),  bat (Float), bat_charging (Boolean), Stress Level (Float)``
+***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR! ***<br />
 
 **⚠️ The API will only send Data will only be received once HR Changes or Battery Info Changes**
 
