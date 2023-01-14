@@ -21,7 +21,12 @@ Once the Standalone OSC Client is connected it will send the following data to t
 *⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
 <br />
 
-***⚠️NEOS VR IMPLEMENTATION IS BEING REWORKED, BREAKING CHANGES WILL OCCUR!***<br />
+Here's a sample dataset for neosvr
+bpm: BPM (int)
+bat: Battery Level Percentage (float) 
+bat_charging: Battery Charging (bool)
+
+``bpm=120,bat=100.00,bat_charging=true``
 
 ## Client Mode
 *⚠️ As the NeosVR Implementation cannot be used with Server Mode or Standalone yet we're currently using Client Mode, **Standalone will be available soon for NeosVR***<br />
