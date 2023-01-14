@@ -14,7 +14,6 @@ Once the Standalone OSC Client is connected it will send the following data to t
 ``/avatar/parameters/lynxhr_hr3_s`` (Signed Float) :<br />
 ``/avatar/parameters/lynxhr_bat`` (Float) :<br />
 ``/avatar/parameters/lynxhr_bat_charging``(Boolean) :<br />
-``/avatar/parameters/lynxhr_slvl``(Float) :<br />
 
 **NEOSVR IMPLEMENTATION**<br />
 *⚠️ This feature is currently unavailable and is **will be available soon***<br />
