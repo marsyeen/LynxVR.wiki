@@ -9,9 +9,9 @@
 | Fossil Watch Gen 6      | WearOS 3       | ✅ |✅ |✅ | Network |
 | Pixel Watch     | WearOS 3       | ✅ |✅ |✅ | Network |
 | Casio Smart Outdoor Watch WSD-F20 | | | | | Network |
-| Huawei Watch 2 | | | | | Network |
-| Huawei Watch 2 Classic | | | | | Network |
-| Kate Spade - Scallop Smartwatch 2 | | | | | Network |
+| Huawei Watch 2 | WearOS 2 |✅ |✅ |✅ | Network |
+| Huawei Watch 2 Classic | WearOS 2 |✅ |✅ |✅ | Network |
+| Kate Spade - Scallop Smartwatch 2 | WearOS 2 | ✅| ✅|✅ | Network |
 | Miband 5      | **Unknown**       | ❌ |❌ |✅ | Blueooth LE |
 | Miband 4      | **Unknown**       | ❌ |❌ |✅ | Blueooth LE |
 | Amazefit 5      | **Unknown**       | ❌ |❌ |✅ | Blueooth LE |
