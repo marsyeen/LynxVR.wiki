@@ -21,10 +21,10 @@ Once the Standalone OSC Client is connected it will send the following data to t
 *⚠️ This method recommends setting up your watch with a hostname or Static IP in your router*<br />
 <br />
 
-Here's a sample dataset for neosvr
-bpm: BPM (int)
-bat: Battery Level Percentage (float) 
-bat_charging: Battery Charging (bool)
+Here's a sample dataset for neosvr<br />
+bpm: BPM (int)<br />
+bat: Battery Level Percentage (float) <br />
+bat_charging: Battery Charging (bool)<br />
 
 ``bpm=120,bat=100.00,bat_charging=true``
 
