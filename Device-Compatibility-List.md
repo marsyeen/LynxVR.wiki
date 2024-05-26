@@ -1,6 +1,6 @@
 # Currently Supported
 
-| Device Name      | Operating System | Standalone Mode | Client Mode | Desktop Mode | Connection Type |
+| Device Name      | Operating System | Standalone Mode | OSC | LynxVR Hub | Connection Type |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Pixel Watch 2 (Recommended)    | WearOS 4       | ✅ |✅ |✅ | Network |
 | Pixel Watch     | WearOS 4       | ✅ |✅ |✅ | Network |
