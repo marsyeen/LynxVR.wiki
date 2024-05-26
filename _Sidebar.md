@@ -1,7 +1,7 @@
 # Avatar Prefabs
 
-## VRChat
+### VRChat
 [Link]
 
-## Resonite
+### Resonite
 [Link]
